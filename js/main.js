@@ -275,7 +275,7 @@
       var range = (max - min) || 1;
       function Y(v) { return top + (1 - (v - min) / range) * (bottom - top); }
       /* grid */
-      ctx.strokeStyle = "rgba(24,73,204,.10)"; ctx.lineWidth = 1;
+      ctx.strokeStyle = "rgba(124,58,237,.10)"; ctx.lineWidth = 1;
       for (var g = 0; g <= 4; g++) {
         var gy2 = top + (bottom - top) * g / 4;
         ctx.beginPath(); ctx.moveTo(pad, gy2); ctx.lineTo(W - pad, gy2); ctx.stroke();
@@ -284,8 +284,8 @@
       var visible = Math.max(2, Math.floor(N * progress));
       /* gradient area under equity line */
       var grad = ctx.createLinearGradient(0, top, 0, bottom);
-      grad.addColorStop(0, "rgba(56,189,248,.34)");
-      grad.addColorStop(1, "rgba(24,73,204,.02)");
+      grad.addColorStop(0, "rgba(192,132,252,.34)");
+      grad.addColorStop(1, "rgba(124,58,237,.02)");
       ctx.beginPath();
       for (var i = 0; i < visible; i++) {
         var x = pad + slot * i + slot / 2, y = Y(candles[i].c);
@@ -298,8 +298,8 @@
       for (var j = 0; j < visible; j++) {
         var c = candles[j], cx = pad + slot * j + slot / 2;
         var up = c.c >= c.o;
-        ctx.strokeStyle = up ? "#1849CC" : "#94a9cf";
-        ctx.fillStyle = up ? "#1849CC" : "#c3d2ee";
+        ctx.strokeStyle = up ? "#7c3aed" : "#a78bca";
+        ctx.fillStyle = up ? "#7c3aed" : "#d6c8f5";
         ctx.lineWidth = 1.6;
         ctx.beginPath(); ctx.moveTo(cx, Y(c.h)); ctx.lineTo(cx, Y(c.l)); ctx.stroke();
         var y1 = Y(Math.max(c.o, c.c)), y2 = Y(Math.min(c.o, c.c));
@@ -309,7 +309,7 @@
       }
       /* equity line */
       var lg = ctx.createLinearGradient(pad, 0, W - pad, 0);
-      lg.addColorStop(0, "#1849CC"); lg.addColorStop(1, "#38bdf8");
+      lg.addColorStop(0, "#7c3aed"); lg.addColorStop(1, "#c084fc");
       ctx.strokeStyle = lg; ctx.lineWidth = 2.6; ctx.lineJoin = "round"; ctx.lineCap = "round";
       ctx.beginPath();
       for (var k = 0; k < visible; k++) {
@@ -321,9 +321,9 @@
       var ex = lastX, ey = Y(candles[visible - 1].c);
       var pulse = reduced ? 5 : 5 + Math.sin(Date.now() / 280) * 1.8;
       ctx.beginPath(); ctx.arc(ex, ey, pulse + 6, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(56,189,248,.22)"; ctx.fill();
+      ctx.fillStyle = "rgba(192,132,252,.22)"; ctx.fill();
       ctx.beginPath(); ctx.arc(ex, ey, 4.6, 0, Math.PI * 2);
-      ctx.fillStyle = "#1849CC"; ctx.fill();
+      ctx.fillStyle = "#7c3aed"; ctx.fill();
       ctx.lineWidth = 2.4; ctx.strokeStyle = "#fff"; ctx.stroke();
     }
     seed();
@@ -352,7 +352,7 @@
       var cell = Math.min((W2 - gap * (cols - 1)) / cols, (H2 - gap * (rows - 1)) / rows);
       var ox = (W2 - (cell * cols + gap * (cols - 1))) / 2;
       var oy = (H2 - (cell * rows + gap * (rows - 1))) / 2;
-      var shades = ["#e8f0fe", "#c7dbfc", "#93b8f7", "#4f83e8", "#1849CC"];
+      var shades = ["#f3e8ff", "#ddd6fe", "#c4b5fd", "#a855f7", "#7c3aed"];
       var seedVal = 42;
       function rand() { seedVal = (seedVal * 1103515245 + 12345) % 2147483648; return seedVal / 2147483648; }
       for (var x = 0; x < cols; x++) {
@@ -361,7 +361,7 @@
           var v = rand() * 0.62 + wave * 0.30 + (x / cols) * 0.28;
           var idx = Math.max(0, Math.min(4, Math.floor(v * 5)));
           var appear = (x / cols) <= progress;
-          actx.fillStyle = appear ? shades[idx] : "#f1f6ff";
+          actx.fillStyle = appear ? shades[idx] : "#f5f0ff";
           var rx = ox + x * (cell + gap), ry = oy + y * (cell + gap), r = Math.min(3, cell / 3);
           actx.beginPath();
           actx.moveTo(rx + r, ry);
