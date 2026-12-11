@@ -1,4 +1,4 @@
-/* Imran Hossain — Portfolio interactions (vanilla JS, no dependencies) */
+/* Imran FX (Imran Hossain) — Portfolio interactions (vanilla JS, no dependencies) */
 (function () {
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -13,20 +13,11 @@
       desc: "Free open-source trading journal with calendar, gallery, analytics, reports, prop-firm tracker, live forex news ticker and Google Sheets auto-database — paid-journal features, free forever.",
       tech: ["JavaScript", "Canvas", "Apps Script", "PWA"] },
     { name: "GILD-AI Terminal", repo: "Gild-AI-Terminal", cat: "trading", stars: 3,
-      desc: "Automated XAU/USD (Gold) trading system with algorithmic signals, risk management and a professional terminal interface.",
-      tech: ["Python", "Algorithmic Trading", "XAU/USD"] },
+      desc: "Automated commodities trading system with algorithmic signals, risk management and a professional terminal interface.",
+      tech: ["Python", "Algorithmic Trading", "Commodities"] },
     { name: "Bybit Trading Bot", repo: "bybit-trading-bot", cat: "trading", stars: 3,
       desc: "Professional crypto perpetuals bot for Bybit — multiple strategies, strict risk management and real-time alerts.",
       tech: ["Python", "Bybit API", "Perpetuals"] },
-    { name: "RiskMaster Platinum", repo: "risk-master-analytics", cat: "trading",
-      desc: "Institutional-grade web risk-management suite for traders — multi-target R:R, position sizing and risk analytics.",
-      tech: ["JavaScript", "Risk Analytics", "Web App"] },
-    { name: "Trade Alert Bot", repo: "trade-alert-bot", cat: "trading",
-      desc: "Telegram bot for crypto and forex price alerts with real-time Binance market notifications.",
-      tech: ["Python", "Telegram", "Binance API"] },
-    { name: "Market Pulse Analytics", repo: "market-pulse-analytics", cat: "trading", stars: 1,
-      desc: "Real-time market analytics dashboard with live charts, signals and trade insights.",
-      tech: ["JavaScript", "Live Charts", "Dashboard"] },
     { name: "TradingView Themes", repo: "tradingview-themes", cat: "trading", stars: 1,
       desc: "A collection of clean, professional chart themes and color schemes for TradingView traders.",
       tech: ["JavaScript", "TradingView", "UI Design"] },
@@ -45,21 +36,12 @@
     { name: "FB-AutoFinder AI", repo: "FB-AutoFinder-AI", cat: "ai", stars: 3,
       desc: "Open-source discovery engine for finding high-traffic Facebook groups, powered by smart analysis.",
       tech: ["JavaScript", "AI", "Automation"] },
-    { name: "AI Content Factory", repo: "ai-content-factory", cat: "ai", stars: 2,
-      desc: "Free-tier AI content and poster generator — social posts, blogs and video scripts in minutes.",
-      tech: ["JavaScript", "Generative AI", "Web App"] },
-    { name: "Auto Dub", repo: "autodub", cat: "ai",
-      desc: "Automated video dubbing pipeline that turns source audio into dubbed tracks with AI voices.",
-      tech: ["Python", "AI Audio", "Automation"] },
     { name: "Open Download Manager", repo: "open-download-manager", cat: "tools",
       desc: "Blazing-fast multi-platform download manager built with Electron, React and a native C++ core.",
       tech: ["Electron", "React", "C++"] },
     { name: "2FA Authenticator", repo: "2fa-Authenticator-", cat: "tools",
       desc: "Client-side TOTP authenticator with encrypted backups and WebAuthn support — your codes never leave your device.",
       tech: ["JavaScript", "WebAuthn", "Security"] },
-    { name: "AlertNews", repo: "alertnews", cat: "tools",
-      desc: "Native Android news-alert app built with Kotlin for fast, focused market and headline updates.",
-      tech: ["Kotlin", "Android", "Mobile"] },
     { name: "Chrome Multi-Profile Manager", repo: "chrome-multi-profile-manager", cat: "tools", stars: 3,
       desc: "Launch and control multiple isolated Chrome profiles from one clean desktop tool.",
       tech: ["Python", "Desktop App", "Automation"] }
@@ -128,7 +110,7 @@
   }
 
   /* ================= Typing roles ================= */
-  var roles = ["Funded Trader", "Financial & Market Analyst", "Web Developer", "Open-Source Builder"];
+  var roles = ["Funded Trader", "Global Financial Market Analyst", "Web Developer", "Open-Source Builder"];
   var typed = $("#typedRole");
   if (typed && !reduced) {
     var ri = 0, ci = roles[0].length, deleting = false;
