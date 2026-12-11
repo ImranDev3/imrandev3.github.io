@@ -17,7 +17,7 @@ I trade forex, commodities (gold & silver), indices & futures (Nasdaq/MNQ), the 
 - Markets section — Forex / Commodities / Indices & Futures (Nasdaq/MNQ) / Stock Market / Perpetuals
 - 18 featured projects with animated category filtering (Trading & Fintech, AI & Automation, Developer Tools)
 - Count-up stats, animated skill bars, build-activity visual
-- Blue + white design system (primary `#1849CC`), glassmorphism cards, scroll-reveal animations
+- Purple + white design system matching the IMRAN.FX logo (primary `#7c3aed`, black accents), glassmorphism cards, scroll-reveal animations
 - Fully responsive, `prefers-reduced-motion` respected
 
 ## Tech
@@ -29,7 +29,7 @@ Deployed with GitHub Pages.
 
 ```
 index.html      — page markup, SEO / Open Graph meta
-css/style.css   — blue-white design system + animations
+css/style.css   — purple-white design system + animations
 js/main.js      — projects data, filters, typing, canvas charts, observers
 ```
 
