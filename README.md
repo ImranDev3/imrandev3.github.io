@@ -8,13 +8,13 @@ Ultra-modern personal portfolio of **Imran Hossain** — Funded Trader · Financ
 
 ## About
 
-I trade forex, commodities (gold & silver), the stock market and perpetual contracts — and I build free, open-source trading tools so professional-grade technology is available to every trader, not just those who can pay $20–$59/month.
+I trade forex, commodities (gold & silver), indices & futures (Nasdaq/MNQ), the stock market and perpetual contracts — and I build free, open-source trading tools so professional-grade technology is available to every trader, not just those who can pay $20–$59/month.
 
 ## Highlights
 
 - Animated hero with live candlestick + equity-curve canvas
 - Typing role animation, rotating avatar ring, floating stat chips
-- Markets section — Forex / Commodities / Stock Market / Perpetuals
+- Markets section — Forex / Commodities / Indices & Futures (Nasdaq/MNQ) / Stock Market / Perpetuals
 - 18 featured projects with animated category filtering (Trading & Fintech, AI & Automation, Developer Tools)
 - Count-up stats, animated skill bars, build-activity visual
 - Blue + white design system (primary `#1849CC`), glassmorphism cards, scroll-reveal animations
